@@ -155,9 +155,32 @@ src/
 
 * 변수/함수: camelCase
 * 컴포넌트: PascalCase
-* 커밋 메시지: Conventional Commits
 
+
+---
+
+## ✔️ 커밋 컨벤션
   * 예: `feat: 타건음 재생 기능 추가`
+
+
+| 키워드 | 설명 |
+| --- | --- |
+| `feat` | 새로운 기능 추가 |
+| `asset` | 에셋 추가 및 업데이트 |
+| `logic` | 비즈니스 로직 수정 |
+| `cont` | 진행중인 작업 |
+| `refactor` | 코드 리팩토링 |
+| `remove` | 파일 삭제 |
+| `rename` | 파일명 수정/이동 |
+| `cleanup` | 코드 정리 |
+| `style` | UI/Style 추가/수정 |
+| `fix` | 버그 수정 |
+| `docs` | 문서 추가/수정 |
+| `adddep` | 의존성 추가 |
+| `remdep` | 의존성 삭제 |
+| `conf` | 설정파일 추가/수정 |
+| `merge` | 브랜치 합병 |
+| `test` | 테스트 |
 
 ---
 
