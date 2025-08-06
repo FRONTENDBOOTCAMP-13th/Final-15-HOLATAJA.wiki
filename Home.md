@@ -2,15 +2,15 @@
 
 ## 🧭 목차
 
-1. [[프로젝트 개요](https://chatgpt.com/g/g-p-68771241bc2c8191ac28c0ca45dd47a3-kibodeu-panmae-syopingmol-peurojegteu/c/689311f3-3fe0-832a-a173-3bd2a5299b4e#%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B0%9C%EC%9A%94)](#프로젝트-개요)
-2. [[폴더 구조](https://chatgpt.com/g/g-p-68771241bc2c8191ac28c0ca45dd47a3-kibodeu-panmae-syopingmol-peurojegteu/c/689311f3-3fe0-832a-a173-3bd2a5299b4e#%ED%8F%B4%EB%8D%94-%EA%B5%AC%EC%A1%B0)](#폴더-구조)
-3. [[기능별 상세 설명](https://chatgpt.com/g/g-p-68771241bc2c8191ac28c0ca45dd47a3-kibodeu-panmae-syopingmol-peurojegteu/c/689311f3-3fe0-832a-a173-3bd2a5299b4e#%EA%B8%B0%EB%8A%A5%EB%B3%84-%EC%83%81%EC%84%B8-%EC%84%A4%EB%AA%85)](#기능별-상세-설명)
-4. [[API 명세](https://chatgpt.com/g/g-p-68771241bc2c8191ac28c0ca45dd47a3-kibodeu-panmae-syopingmol-peurojegteu/c/689311f3-3fe0-832a-a173-3bd2a5299b4e#api-%EB%AA%85%EC%84%B8)](#api-명세)
-5. [[DB 스키마](https://chatgpt.com/g/g-p-68771241bc2c8191ac28c0ca45dd47a3-kibodeu-panmae-syopingmol-peurojegteu/c/689311f3-3fe0-832a-a173-3bd2a5299b4e#db-%EC%8A%A4%ED%82%A4%EB%A7%88)](#db-스키마)
-6. [[코드 컨벤션](https://chatgpt.com/g/g-p-68771241bc2c8191ac28c0ca45dd47a3-kibodeu-panmae-syopingmol-peurojegteu/c/689311f3-3fe0-832a-a173-3bd2a5299b4e#%EC%BD%94%EB%93%9C-%EC%BB%A8%EB%B2%A4%EC%85%98)](#코드-컨벤션)
-7. [[Git 전략](https://chatgpt.com/g/g-p-68771241bc2c8191ac28c0ca45dd47a3-kibodeu-panmae-syopingmol-peurojegteu/c/689311f3-3fe0-832a-a173-3bd2a5299b4e#git-%EC%A0%84%EB%9E%B5)](#git-전략)
-8. [[배포 가이드](https://chatgpt.com/g/g-p-68771241bc2c8191ac28c0ca45dd47a3-kibodeu-panmae-syopingmol-peurojegteu/c/689311f3-3fe0-832a-a173-3bd2a5299b4e#%EB%B0%B0%ED%8F%AC-%EA%B0%80%EC%9D%B4%EB%93%9C)](#배포-가이드)
-9. [[FAQ](https://chatgpt.com/g/g-p-68771241bc2c8191ac28c0ca45dd47a3-kibodeu-panmae-syopingmol-peurojegteu/c/689311f3-3fe0-832a-a173-3bd2a5299b4e#faq)](#faq)
+1. 프로젝트 개요
+2. 폴더 구조
+3. 기능별 상세 설명
+4. API 명세
+5. DB 스키마
+6. 코드 컨벤션
+7. Git 전략
+8. 배포 가이드
+9. FAQ
 
 ---
 
