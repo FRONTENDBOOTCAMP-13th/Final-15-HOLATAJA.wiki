@@ -29,6 +29,7 @@
 ```bash
 src/
 ├── app/                  # Next.js 라우트
+│   ├── auth/             # 로그인/회원가입
 │   ├── products/         # 상품 목록/상세
 │   ├── carts/            # 장바구니
 │   ├── checkout/         # 결제 페이지
