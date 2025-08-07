@@ -33,6 +33,7 @@ src/
 │   ├── carts/            # 장바구니
 │   ├── checkout/         # 결제 페이지
 │   └── my/               # 마이페이지
+│   └── components-preview# 컴포넌트 프리뷰
 ├── components/           # 공통 UI 컴포넌트
 ├── data/                 # API 호출 (서버 액션 포함)
 ├── store/                # Zustand 상태 관리
