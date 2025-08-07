@@ -27,18 +27,18 @@
 
 ```bash
 src/
-├── app/                  # Next.js 라우트
-│   ├── auth/             # 로그인/회원가입
-│   ├── products/         # 상품 목록/상세
-│   ├── carts/            # 장바구니
-│   ├── checkout/         # 결제 페이지
-│   └── my/               # 마이페이지
-│   └── components-preview# 컴포넌트 프리뷰
-├── components/           # 공통 UI 컴포넌트
-├── data/                 # API 호출 (서버 액션 포함)
-├── store/                # Zustand 상태 관리
-├── types/                # 전역 타입 정의
-└── utils/                # 유틸 함수
+├── app/                    # Next.js 라우트
+│   ├── auth/               # 로그인/회원가입
+│   ├── products/           # 상품 목록/상세
+│   ├── carts/              # 장바구니
+│   ├── checkout/           # 결제 페이지
+│   └── my/                 # 마이페이지
+│   └── components-preview  # 컴포넌트 프리뷰
+├── components/             # 공통 UI 컴포넌트
+├── data/                   # API 호출 (서버 액션 포함)
+├── store/                  # Zustand 상태 관리
+├── types/                  # 전역 타입 정의
+└── utils/                  # 유틸 함수
 ```
 
 ---
