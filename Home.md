@@ -158,21 +158,6 @@ src/
   myBookmarkId: number;
   options: [];
 }
-
-
-### POST /orders
-
-* 결제 데이터 저장
-
-```json
-{
-  "user_id": 1,
-  "products": [
-    { "product_id": 2, "option": "blue switch", "quantity": 1 }
-  ],
-  "payment_method": "card",
-  "address": "서울시 강남구"
-}
 ```
 
 ---
