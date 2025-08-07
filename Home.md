@@ -164,35 +164,48 @@ src/
 
 ## 🗄 DB 스키마 (Mongoose 기반)
 
-### User
+### 📦 Product
 
-```ts
-{
-  _id: ObjectId,
-  name: string,
-  email: string,
-  password: string,
-  createdAt: Date
-}
-```
-
-### Product
-
-```ts
-{
-  _id: ObjectId,
-  name: string,
-  price: number,
-  images: string[],
-  category: string,
-  options: [
-    { type: string, stock: number }
-  ],
-  soundFiles: string[]
-}
-```
-
-### Order, Review, QnA, Bookmark 등은 동일한 방식으로 관리
+| 필드명         | 타입                     | 필수 | 설명 |
+|----------------|--------------------------|------|------|
+| `_id`          | ObjectId                 | ✅   | MongoDB 고유 ID |
+| `name`         | string                   | ✅   | 상품명 |
+| `price`        | number                   | ✅   | 상품 가격 |
+| `quantity`     | number                   | ✅   | 재고 수량 |
+| `content`      | string                   | ✅   | 상품 상세 설명 (HTML 포함 가능) |
+| `show`         | boolean                  | ✅   | 사용자에게 노출 여부 |
+| `active`       | boolean                  | ✅   | 판매 활성 상태 여부 |
+| `mainImages`   | object[]                 | ✅   | 이미지 배열 |
+| └ `type`       | 'detail' \| 'info'       | ✅   | 이미지 구분 (상세/정보) |
+| └ `originalname`| string                  | ✅   | 업로드된 원본 파일명 |
+| └ `name`       | string                   | ✅   | 서버 저장 파일명 |
+| └ `path`       | string                   | ✅   | 이미지 경로 URL |
+| `extra`        | object                   | ✅   | 추가 정보 |
+| └ `isNew`      | boolean                  | ✅   | 신상품 여부 |
+| └ `category`   | 'BLUE' \| 'BROWN' \| ... | ✅   | 축 종류 |
+| └ `option`     | string[]                 | ✅   | 옵션 목록 |
+| └ `description`| string                   | ✅   | 상품 설명 |
+| └ `function-tag`| string[]                | ✅   | 기능 태그 (방수, 무선 등) |
+| └ `soundfile`  | string                   | ❌   | 타건음 파일 URL |
+| `shippingFees` | number                   | ✅   | 배송비 |
+| `seller_id`    | number                   | ✅   | 판매자 ID (참조용) |
+| `buyQuantity`  | number                   | ✅   | 누적 판매량 |
+| `createdAt`    | string (Date)            | ✅   | 생성일 |
+| `updatedAt`    | string (Date)            | ✅   | 수정일 |
+| `seller`       | object                   | ✅   | 판매자 정보 (Populate) |
+| └ `email`      | string                   | ✅   | 이메일 |
+| └ `name`       | string                   | ✅   | 이름 |
+| └ `phone`      | string                   | ✅   | 전화번호 |
+| └ `address`    | string                   | ✅   | 주소 |
+| └ `extra.birthday` | string               | ✅   | 생년월일 |
+| └ `extra.address`  | object[]             | ✅   | 상세 주소 목록 (id, name, value) |
+| `replies`      | object[]                 | ✅   | 상품 리뷰 목록 |
+| └ `rating`     | number (1~5)             | ✅   | 별점 |
+| └ `content`    | string                   | ✅   | 리뷰 내용 |
+| └ `user`       | object                   | ✅   | 작성자 정보 |
+| `bookmarks`    | number                   | ✅   | 찜 수 |
+| `myBookmarkId` | number                   | ✅   | 내 찜 ID (없으면 0) |
+| `options`      | array                    | ❌   | 옵션 데이터 (현재 미사용 또는 예정) |
 
 ---
 
