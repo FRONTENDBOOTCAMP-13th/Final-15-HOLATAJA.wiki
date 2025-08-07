@@ -86,26 +86,34 @@ src/
 
 ## 📄 API 명세 (일부 예시)
 
-### GET /products
+### [GET] /api/products/:id
 
-* 상품 상세 조회
+📌 **상품 상세 정보 조회**
 
-```json
-[
-  {
-    _id: number;
+- **메서드**: GET  
+- **엔드포인트**: `/api/products/:id`  
+- **인증**: 선택 (찜 여부 등 유저 정보 포함 시 필요)  
+- **설명**: 특정 상품의 상세 정보와 판매자 정보, 리뷰, 북마크 상태 등을 포함한 데이터 반환
+
+---
+
+### ✅ 응답 데이터 구조
+
+```ts
+{
+  _id: number;
   price: number;
   quantity: number;
   name: string;
   content: string;
   show: boolean;
   active: boolean;
-  mainImages: {
+  mainImages: Array<{
     type: 'detail' | 'info';
     originalname: string;
     name: string;
     path: string;
-  }[];
+  }>;
   extra: {
     isNew: boolean;
     category: 'BLUE' | 'BROWN' | 'RED' | 'OTHER';
@@ -127,10 +135,14 @@ src/
     address: string;
     extra: {
       birthday: string;
-      address: { id: number; name: string; value: string }[];
+      address: Array<{
+        id: number;
+        name: string;
+        value: string;
+      }>;
     };
   };
-  replies: {
+  replies: Array<{
     _id: number;
     rating: number;
     content: string;
@@ -140,14 +152,13 @@ src/
       name: string;
       image: null;
     };
-    createdAt: '2025.07.17 11:16:18';
-  }[];
+    createdAt: string;
+  }>;
   bookmarks: number;
   myBookmarkId: number;
   options: [];
-  }
-]
-```
+}
+
 
 ### POST /orders
 
